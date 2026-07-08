@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 
 export default function Movies() {
 
@@ -39,7 +40,7 @@ export default function Movies() {
                             <h3 className="card-title">{movie.title}</h3>
                             <p className="card-text">{movie.genere}</p>
                             <p className="card-text">{movie.abstract}</p>
-
+                            <Link to={`/movies/${movie.id}`} className="btn btn-primary">Dettagli</Link>
                         </div>
                     </div>
                 </div>

@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import DefaultLayout from './layout/DefaultLayout.jsx'
 import Movies from './pages/Movies.jsx'
+import MovieDetails from './pages/MovieDetails.jsx'
 
 function App() {
 
@@ -12,7 +13,7 @@ function App() {
       <Routes>
         <Route  element={<DefaultLayout />}>
           <Route path="/" element={<Movies />} />
-          <Route path="/movies/:id" element={<h1>Movie Details</h1>} />
+          <Route path="/movies/:id" element={<MovieDetails />} />
 
 
         </Route>
