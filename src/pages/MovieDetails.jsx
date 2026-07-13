@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
+import FormReview from "../components/FormReview";
+
 
 export default function MovieDetails() {
 
@@ -81,6 +83,11 @@ export default function MovieDetails() {
 
 
         </section>
+
+        
+        <FormReview movieId={id} onReviewAdded={() => fetchData(url)} />
+
+        
 
 
         </>
